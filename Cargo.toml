@@ -1,0 +1,8 @@
+[package]
+name = "ara1427"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1427 Astronaut Training Log — local-first, std only"
+license = "MIT"
+
+[dependencies]
