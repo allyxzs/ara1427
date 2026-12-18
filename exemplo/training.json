@@ -1,0 +1,33 @@
+{
+  "sleep_h": 7.2,
+  "resting_hr": 52,
+  "baseline_hr": 50,
+  "chronic_weekly_load": 1800,
+  "sessions": [
+    {
+      "type": "run",
+      "duration_min": 45,
+      "rpe": 7
+    },
+    {
+      "type": "strength",
+      "duration_min": 60,
+      "rpe": 8
+    },
+    {
+      "type": "bike",
+      "duration_min": 50,
+      "rpe": 6
+    },
+    {
+      "type": "mobility",
+      "duration_min": 30,
+      "rpe": 3
+    },
+    {
+      "type": "run",
+      "duration_min": 40,
+      "rpe": 8
+    }
+  ]
+}
